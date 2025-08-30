@@ -71,9 +71,8 @@ tekoa_lat = 31.62
 tekoa_lon = 35.13
 ax.scatter(tekoa_lon, tekoa_lat, color="purple", s=200, marker='*', edgecolors="white", zorder=6) # Star marker for emphasis
 # Changed text color for Tekoa label for better contrast
-ax.text(tekoa_lon + 0.05, tekoa_lat + 0.05, " ", fontsize=10, va="bottom", weight="bold", color='darkgreen', # Changed color
-        path_effects=[patheffects.withStroke(linewidth=3, foreground='white')]) # Changed outline
-
+ax.text(tekoa_lon + 0.05, tekoa_lat - 0.05, "Tekoa\n(Amos's Home)", fontsize=10, va="top", weight="bold", color='darkgreen',
+        path_effects=[patheffects.withStroke(linewidth=3, foreground='white')])
 
 # Title and styling
 plt.title("Map of Amos 1–2: Nations, Judgments & Fulfillments", fontsize=14, weight="bold", color='black',
